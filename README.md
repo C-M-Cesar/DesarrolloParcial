@@ -10,7 +10,7 @@ Instrucciones para ejecutar el proyecto en un entorno de desarrollo local.
 ## 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/C-M-Cesar/ParcialDesarrolloSoftware.git
+git clone https://github.com/C-M-Cesar/DesarrolloParcial.git
 cd ParcialDesarrolloSoftware
 ```
 
